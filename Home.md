@@ -1,0 +1,3 @@
+Informal documentation for now. I'll make this cleaner when I have terrain working.
+
+Welcome to the mcmapper wiki! This is the place where explanations for this library go. Should these be in the actual source code? Yes. But they're not as of now (because I'm lazy), so here they are. Only stable features are covered in this wiki (although nothing is really stable at this stage in the library's development).
