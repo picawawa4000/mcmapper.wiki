@@ -25,10 +25,12 @@ SearchTree genCustomSearchTree() {
 }
 ```
 
-VANILLA_BIOME_ENUM_CONSTS is just a macro containing every vanilla biome, including THE_VOID at 0, and should always appear at the beginning of every biome enum. Because of this, the default `Biome` enum is implemented as:
+`VANILLA_BIOME_ENUM_CONSTS` is just a macro containing every vanilla biome, including the special declaration `THE_VOID = 0`, and should always appear at the beginning of every biome enum. Because of this, the default `Biome` enum is implemented as:
 
 ```
 enum Biome {
     VANILLA_BIOME_ENUM_CONSTS
 };
 ```
+
+Note that all of this is untested in practice. I said that I would only document stable features, but since nothing is stable right now, this feels like a good place to start.
